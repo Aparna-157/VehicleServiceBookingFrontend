@@ -1,0 +1,87 @@
+
+/* -------------------------------
+   Heading
+---------------------------------- */
+h3 {
+  font-size: 4rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #061729;
+  letter-spacing: 0.5px;
+}
+
+/* -------------------------------
+   Form Layout
+---------------------------------- */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* -------------------------------
+   Input Fields
+---------------------------------- */
+input {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid #021330;
+  border-radius: 90px;
+  font-size: 1rem;
+  background-color: #fdfdfd;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.03);
+}
+
+input:focus {
+  border-color: #9ea3ad;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15);
+  outline: none;
+}
+
+/* -------------------------------
+   Submit Button
+---------------------------------- */
+button[type="submit"] {
+  width: 100%;
+  padding: 1rem 1.2rem;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  color: #ffffff;
+  font-size: 1.05rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 6px 12px rgba(10, 28, 67, 0.3);
+}
+
+button[type="submit"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(37, 99, 235, 0.4);
+}
+
+/* -------------------------------
+   Responsive Layout
+---------------------------------- */
+@media (max-width: 480px) {
+  div {
+    padding: 1.5rem;
+    margin: 2rem 1rem;
+  }
+
+  h3 {
+    font-size: 1.5rem;
+  }
+
+  input {
+    font-size: 0.95rem;
+    padding: 0.85rem;
+  }
+
+  button[type="submit"] {
+    font-size: 1rem;
+    padding: 0.85rem 1rem;
+  }
+}
