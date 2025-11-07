@@ -110,6 +110,7 @@ const UserBookings = () => {
             <tbody>
               {bookings.map(b => (
                 <tr key={b.bookingId}>
+          
                   <td>{getVehicleName(b.vehicleId)}</td>
                   <td>{new Date(b.date).toLocaleDateString()}</td>
                   <td>{b.timeSlot}</td>

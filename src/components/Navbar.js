@@ -29,7 +29,7 @@ function Navbar({ isAuthenticated, onLogout }) {
   return (
     <nav className="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
       <div className="container">
-        <Link className="navbar-brand" to="/">Vehicle Service Booking</Link>
+        <Link className="navbar-brand" to="/">Vehicle Service Booking (VSB) </Link>
         <div className="collapse navbar-collapse">
           <ul className="navbar-nav ms-auto">
             {!isAuthenticated ? (
@@ -94,12 +94,12 @@ function Navbar({ isAuthenticated, onLogout }) {
                     <li className="nav-item">
                       <Link className="nav-link" to="/dashboard">Dashboard</Link>
                     </li>
-                    {/* <li className="nav-item">
-                      <Link className="nav-link" to="/vehicles">My Vehicles</Link>
-                    </li> */}
                     <li className="nav-item">
-                      <Link className="nav-link" to="/my-bookings">My Bookings</Link>
+                      <Link className="nav-link" to="/vehicles">My Vehicles</Link>
                     </li>
+                    {/* <li className="nav-item">
+                      <Link className="nav-link" to="/my-bookings">My Bookings</Link>
+                    </li> */}
                     <li className="nav-item">
                       <Link className="nav-link" to="/book-service">Book Service</Link>
                     </li>

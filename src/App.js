@@ -8,8 +8,8 @@ import Dashboard from './components/Dashboard';
 import AdminDashboard from './components/AdminDashboard';
 import VehicleList from './components/VehicleList';
 import AddVehicle from './components/AddVehicle';
-import EditVehicle from './components/EditVehicle';
 import EditProfile from './components/EditProfile';
+import EditVehicle from './components/EditVehicle';
 import ServiceCenterList from './components/ServiceCenterList';
 import AddServiceCenter from './components/AddServiceCenter';
 import MechanicList from './components/MechanicList';
@@ -81,7 +81,6 @@ function AppWrapper() {
   <Route path="/vehicles" element={<VehicleList />} />
 <Route path="/add-vehicle" element={<AddVehicle />} />
 <Route path="/edit-vehicle/:id" element={<EditVehicle />} />
-
  <Route path="/service-centers" element={<ServiceCenterList />} />
 <Route path="/mechanics" element={<MechanicList />} />
 <Route path="/service-types" element={<ServiceTypeList />} />

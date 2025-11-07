@@ -1,59 +1,35 @@
-import React, { useEffect, useState } from 'react';
-import invoiceApi from '../services/invoiceApi';
 
-const AdminInvoices = () => {
-  const [invoices, setInvoices] = useState([]);
+// src/components/AssignServiceType.js
+import React, { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
+import { assignServiceType } from '../services/serviceCenterService';
 
-  useEffect(() => {
-    fetchInvoices();
-  }, []);
+function AssignServiceType() {
+  const [formData, setFormData] = useState({ mechanicId: '', serviceTypeId: '' });
+  const navigate = useNavigate();
 
-  const fetchInvoices = async () => {
+  const handleChange = e => {
+    setFormData({ ...formData, [e.target.name]: e.target.value });
+  };
+
+  const handleSubmit = async e => {
+    e.preventDefault();
     try {
-      const res = await invoiceApi.get('/Invoice');
-      setInvoices(res.data);
-    } catch (err) {
-      console.error(err);
+      await assignServiceType(formData);
+      alert('Service type assigned to mechanic');
+      navigate('/mechanics');
+    } catch {
+      alert('Failed to assign service type');
     }
   };
 
   return (
-    <div>
-      <h2>All Invoices</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Invoice ID</th>
-            <th>User</th>
-            <th>Email</th>
-            <th>Vehicle</th>
-            <th>Service Center</th>
-            <th>Service Type</th>
-            <th>Date</th>
-            <th>Time Slot</th>
-            <th>Total Amount</th>
-            <th>Payment Status</th>
-          </tr>
-        </thead>
-        <tbody>
-          {invoices.map(inv => (
-            <tr key={inv.invoiceId}>
-              <td>{inv.invoiceId}</td>
-              <td>{inv.userName}</td>
-              <td>{inv.email}</td>
-              <td>{inv.vehicleName} ({inv.vehicleNumber})</td>
-              <td>{inv.serviceCenterName}</td>
-              <td>{inv.serviceType}</td>
-              <td>{new Date(inv.date).toLocaleDateString()}</td>
-              <td>{inv.timeSlot}</td>
-              <td>{inv.totalAmount}</td>
-              <td>{inv.paymentStatus}</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
+    <form onSubmit={handleSubmit}>
+      <h3>Assign Service Type to Mechanic</h3>
+      <input name="mechanicId" placeholder="Mechanic ID" onChange={handleChange} required />
+      <input name="serviceTypeId" placeholder="Service Type ID" onChange={handleChange} required />
+      <button type="submit">Assign</button>
+    </form>
   );
-};
-
-export default AdminInvoices;
+}
+export default AssignServiceType;

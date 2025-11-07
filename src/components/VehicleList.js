@@ -1,4 +1,4 @@
-// export default VehicleList;
+
 import React, { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { getVehiclesByUser, getAllVehicles, deleteVehicle } from '../services/vehicleService';

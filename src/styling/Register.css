@@ -1,79 +1,103 @@
-/* Register.css: Dark & Industrial Style */
- 
-/* --- Page Background and Centering --- */
 .register-page {
-    /* Dark background, perhaps a subtle texture of concrete or dark steel */
-    background-color: #2f4f6b;
-    /* Optional: Use a dark, industrial image URL here if you prefer */
-    /* background-image: url('path/to/dark-garage-bg.jpg'); */
-    background-size: cover;
-    background-position: center;
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 20px 0;
+  background-color: #f0f4f8;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
- 
-/* --- Form Card Container --- */
+
 .register-card {
-    background-color: rgba(152, 152, 181, 0.95); /* Very dark, slightly transparent card */
-    padding: 35px;
-    border-radius: 10px;
-    /* Neon accent border/glow */
-    box-shadow: 0 0 15px rgba(0, 191, 255, 0.5);
-    max-width: 450px;
-    width: 90%;
-    border: 1px solid rgba(124, 119, 172, 0.2); /* Subtle blue border */
+  background-color: #ffffff;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  max-width: 450px;
+  width: 100%;
 }
- 
-/* --- Title & Text Styling --- */
+
 .register-card h2 {
-    color: #e0f7fa; /* Light cyan text for contrast */
-    font-weight: 700;
+  color: #0077b6;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 1.5rem;
 }
- 
-/* Ensures all default text inside the card is light */
-.register-card p, .register-card a, .register-card .form-control {
-    color: #b0bec5;
+
+.input-wrapper {
+  position: relative;
+  margin-bottom: 1.2rem;
 }
- 
-/* --- Custom Icon Styling (using Emojis as icons) --- */
-.custom-icon-text {
-    /* High-contrast blue accent */
-    background-color: #00bfff;
-    color: #bebec9; /* Dark text on bright background */
-    font-size: 1.2rem;
-    padding: 0.375rem 0.75rem;
-    width: 45px;
-    text-align: center;
+
+.input-icon {
+  position: absolute;
+  top: 50%;
+  left: 1rem;
+  transform: translateY(-50%);
+  font-size: 1.2rem;
+  color: #0077b6;
+  pointer-events: none;
 }
- 
-/* --- Input Styling for Dark Mode --- */
+
 .form-control {
-    background-color: #2b2b40; /* Slightly lighter dark input field */
-    border: 1px solid #4a4a6b;
-    color: #e0f7fa;
+  background-color: #f9fbfc;
+  border: 1px solid #ccd6dd;
+  color: #1c1c1c;
+  padding-left: 2.5rem;
+  border-radius: 8px;
+  height: 45px;
+  font-size: 0.95rem;
 }
- 
-/* --- Input Focus State (Neon Glow) --- */
+
+.form-control::placeholder {
+  color: #555;
+}
+
 .form-control:focus {
-    border-color: #00bfff;
-    box-shadow: 0 0 0 0.25rem rgba(0, 191, 255, 0.4);
-    background-color: #2b2b40; /* Keep background dark on focus */
+  border-color: #0077b6;
+  box-shadow: 0 0 0 0.2rem rgba(0, 119, 182, 0.25);
+  outline: none;
 }
- 
-/* --- Button Styling (Accent Color) --- */
+
 .btn-primary {
-    background-color: #00bfff !important;
-    border-color: #00bfff !important;
-    color: #b0b0d0 !important; /* Dark text on bright button */
-    font-weight: bold;
-    transition: background-color 0.3s;
+  background: linear-gradient(135deg, #0077b6, #00b4d8);
+  border: none;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.9rem;
+  border-radius: 30px;
+  width: 100%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
- 
-/* Link Styling */
-.login-link {
-    color: #00bfff;
-    font-weight: 600;
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 119, 182, 0.3);
+}
+
+@media (max-width: 480px) {
+  .register-card {
+    padding: 1.8rem;
+  }
+
+  .form-control {
+    font-size: 0.9rem;
+    height: 42px;
+  }
+
+  .register-card h2 {
+    font-size: 1.5rem;
+  }
+}
+.toggle-password {
+  position: absolute;
+  top: 50%;
+  right: 0.75rem;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  color: #0077b6;
+  padding: 0;
 }

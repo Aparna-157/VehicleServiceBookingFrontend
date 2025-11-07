@@ -82,19 +82,30 @@ function Home() {
  
       {/* --- ✅ NEW: Contact Us Section --- */}
       <section id="contact" className="contact-us">
-        <h3>Get In Touch 📞- Contact Details</h3>
-        <div className="contact-container">
-            <div className="contact-info">
-              <p className="mt-3">
-                    Have a question about a specific service or need to change a booking? Reach out directly!
-                </p>
-                <p><strong>Email:</strong> support@vehicleservice.com</p>
-                <p><strong>Phone:</strong> (555) 123-4567</p>
-                <p><strong>Address:</strong> 123 Garage Lane, Auto City, Service Hub 45678</p>
-             
-            </div>
+  <h3 className="contact-title">📞 Get In Touch</h3>
+  <div className="contact-container">
+    <div className="contact-card">
+      <p className="contact-message">
+        Have a question about a specific service or need to change a booking? Reach out directly!
+      </p>
+      <div className="contact-details">
+        <div className="contact-item">
+          <span className="contact-icon">📧</span>
+          <span><strong>Email:</strong> support@vehicleservice.com</span>
         </div>
-      </section>
+        <div className="contact-item">
+          <span className="contact-icon">📱</span>
+          <span><strong>Phone:</strong> (555) 123-4567</span>
+        </div>
+        <div className="contact-item">
+          <span className="contact-icon">📍</span>
+          <span><strong>Address:</strong> 123 Garage Lane, Auto City, Service Hub 45678</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
     </div>
   );
 }
