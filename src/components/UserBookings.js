@@ -127,7 +127,7 @@ const UserBookings = () => {
                       <>
                         <button
                           className="btn btn-sm btn-outline-primary me-2"
-                          onClick={() => handleEditClick(b)}
+                          onClick={() => handleEditClick(b.bookingId)}
                         >
                           Reschedule
                         </button>

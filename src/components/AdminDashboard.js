@@ -86,7 +86,7 @@ function AdminDashboard() {
           <li className="list-group-item"><Link to="/add-service-center">Add Service Center</Link></li>
           <li className="list-group-item"><Link to="/add-mechanic">Add Mechanic</Link></li>
           <li className="list-group-item"><Link to="/add-service-type">Add Service Type</Link></li>
-          <li className="list-group-item"><Link to="/assign-service-type">Assign Service Type</Link></li>
+          {/*<li className="list-group-item"><Link to="/assign-service-type">Assign Service Type</Link></li>*/}
         </ul>
       </div>
 
